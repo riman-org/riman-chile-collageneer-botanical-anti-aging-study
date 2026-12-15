@@ -852,5 +852,9 @@
       ],
       "conclusion": "En conclusion, le Collagène offre une promesse significative sur le marché chilien en tant qu'alternative botanique au rétinol, en particulier pour aborder le photo-vieillissement et la sensibilité de la peau. Bien que les métriques quantitatives montrent une forte approbation pour les bénéfices d'hydratation et de fermeté, des barrières substantielles persistent concernant la parité de puissance perçue avec les actifs synthétiques et la disponibilité physique. Le NPS négatif souligne l'urgence d'améliorer l'éducation des consommateurs et les canaux de distribution. En exploitant les preuves cliniques pour valider les allégations d'efficacité et en ciblant les démographies à hauts revenus et scientifiquement alphabétisées via les cliniques esthétiques B2B, RIMAN Skincare peut positionner efficacement le Collagène comme une solution premium, sûre et axée sur les résultats pour répondre aux besoins évolutifs des consommateurs chiliens."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
